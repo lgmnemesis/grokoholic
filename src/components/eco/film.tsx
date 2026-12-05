@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Pause, Play } from "lucide-react";
 
-const VIDEO_ID = "JHqCnl6WAJw";
+const VIDEO_ID = "S_uEx1OHV8c";
 const POSTER = `https://i.ytimg.com/vi/${VIDEO_ID}/maxresdefault.jpg`;
 
 type YtPlayer = {
