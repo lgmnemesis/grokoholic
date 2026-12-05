@@ -1,0 +1,8 @@
+{
+  "VITE_AUTH_ENABLED": "false",
+  "deploy": {
+    "database": false
+  },
+  "VITE_CATALOG_URL": "https://azure-linden-knng.here.now/catalog.json",
+  "CATALOG_URL": "https://azure-linden-knng.here.now/catalog.json"
+}

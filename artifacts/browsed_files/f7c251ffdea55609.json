@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-08-28T22:10:00.000Z",
+  "source": "snapshot",
+  "hdkLine": "0.7",
+  "templateUrl": null,
+  "skillUrl": null,
+  "peer": {
+    "online": true,
+    "bootstrapUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "relayUrl": "https://dev-test-bootstrap2.holochain.org/"
+  },
+  "happs": [
+    {
+      "id": "notebooks",
+      "name": "Notebooks",
+      "description": "Collaborative notebooks.",
+      "githubRepo": "lightningrodlabs/notebooks",
+      "happFilename": "notebooks.happ",
+      "downloadUrl": "https://github.com/lightningrodlabs/notebooks/releases/latest/download/notebooks.happ",
+      "sha256": "3939d93004e996412c616c2582e01b20368372402ba50c86a2d1c7188ba5141a",
+      "hdkLine": "0.7",
+      "publisher": "Grokoholic",
+      "kind": "tool"
+    },
+    {
+      "id": "unyt",
+      "name": "Unyt",
+      "description": "Peer-to-peer accounting.",
+      "githubRepo": "unytco/unyt-sandbox",
+      "happFilename": "unyt.happ",
+      "downloadUrl": "https://github.com/unytco/unyt-sandbox/releases/latest/download/unyt.happ",
+      "sha256": "5a28dbe21e5e4194b6dee41c722dd920280b953ba2087d150b9115d2c36dfd08",
+      "hdkLine": "0.7",
+      "publisher": "Grokoholic",
+      "kind": "tool"
+    },
+    {
+      "id": "moss-group",
+      "name": "Moss group",
+      "description": "Group DNA for Moss.",
+      "githubRepo": "lightningrodlabs/moss",
+      "happFilename": "group.happ",
+      "downloadUrl": "https://github.com/lightningrodlabs/moss/releases/latest/download/group.happ",
+      "sha256": "643563f7485bc8c208f170e718acf613d424f2d122a5fd7a3e671a4018725ce1",
+      "hdkLine": "0.7",
+      "publisher": "Grokoholic",
+      "kind": "group-dna"
+    }
+  ],
+  "groups": [
+    {
+      "id": "bubble",
+      "name": "Bubble",
+      "happId": "notebooks",
+      "type": "recipe",
+      "appId": "bubble",
+      "networkSeed": "bubble",
+      "happDownloadUrl": "https://github.com/lightningrodlabs/notebooks/releases/latest/download/notebooks.happ",
+      "bootstrapUrl": "https://dev-test-bootstrap2.holochain.org/",
+      "relayUrl": "https://dev-test-bootstrap2.holochain.org/",
+      "happSha256": "3939d93004e996412c616c2582e01b20368372402ba50c86a2d1c7188ba5141a",
+      "hosted": true,
+      "publisher": "Grokoholic",
+      "notes": "Named group. Notebooks happ, seed bubble."
+    },
+    {
+      "id": "grokoholic-notebooks",
+      "name": "grokoholic-notebooks",
+      "happId": "notebooks",
+      "type": "recipe",
+      "appId": "grokoholic-notebooks",
+      "networkSeed": "grokoholic-notebooks",
+      "happDownloadUrl": "https://github.com/lightningrodlabs/notebooks/releases/latest/download/notebooks.happ",
+      "bootstrapUrl": "https://dev-test-bootstrap2.holochain.org/",
+      "relayUrl": "https://dev-test-bootstrap2.holochain.org/",
+      "happSha256": "3939d93004e996412c616c2582e01b20368372402ba50c86a2d1c7188ba5141a",
+      "hosted": true,
+      "publisher": "Grokoholic",
+      "notes": "Named group. Notebooks happ, seed grokoholic-notebooks."
+    },
+    {
+      "id": "unyt-room",
+      "name": "Unyt room",
+      "happId": "unyt",
+      "type": "recipe",
+      "appId": "unyt-room",
+      "networkSeed": "network-seed",
+      "happDownloadUrl": "https://github.com/unytco/unyt-sandbox/releases/latest/download/unyt.happ",
+      "bootstrapUrl": "https://dev-test-bootstrap2.holochain.org/",
+      "relayUrl": "https://dev-test-bootstrap2.holochain.org/",
+      "happSha256": "5a28dbe21e5e4194b6dee41c722dd920280b953ba2087d150b9115d2c36dfd08",
+      "hosted": true,
+      "publisher": "Grokoholic",
+      "notes": "Harvester default seed, not a public alliance."
+    }
+  ]
+}

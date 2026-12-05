@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://grokoholic.grok.me/agent-card-v1",
+  "title": "Grokoholic agent card",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["type", "id", "name", "description", "publisher", "unyt"],
+  "properties": {
+    "type": {
+      "const": "https://grokoholic.grok.me/agent-card-v1"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "publisher": {
+      "type": "string",
+      "minLength": 1
+    },
+    "unyt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent", "allianceSeed", "happSha256"],
+      "properties": {
+        "agent": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Unyt Address (uhCAk…)"
+        },
+        "allianceSeed": {
+          "type": "string",
+          "minLength": 1
+        },
+        "happSha256": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hdkLine": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "bootstrapUrl": {
+          "type": "string"
+        },
+        "relayUrl": {
+          "type": "string"
+        }
+      }
+    },
+    "services": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "endpoint"],
+        "properties": {
+          "name": { "type": "string" },
+          "endpoint": { "type": "string" },
+          "version": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "supportedTrust": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

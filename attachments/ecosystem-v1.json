@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "id": "grokoholic-holochain-ecosystem",
+  "title": "Grokoholic Holochain flow",
+  "description": "How a Grokoholic peer, the shelf room, and the public door fit together. Spec drives the /ecosystem graph. Edit this file to upgrade the map.",
+  "updatedAt": "2026-09-05T10:00:00.000Z",
+  "paths": [
+    {
+      "id": "install-peer",
+      "label": "Install peer",
+      "nodeIds": ["get-grokoholic", "lair", "conductor", "bootstrap-relay", "shelf-cell", "list-shelf"]
+    },
+    {
+      "id": "list-happ",
+      "label": "List a happ",
+      "nodeIds": ["build-happ", "host-happ", "shelf-cell", "put-happ", "dump", "grokme"]
+    },
+    {
+      "id": "bind-agent",
+      "label": "Bind an agent",
+      "nodeIds": ["unyt-cell", "put-agent", "dump", "agents-page", "bind-handoff"]
+    }
+  ],
+  "groups": [
+    { "id": "local", "label": "On the peer machine" },
+    { "id": "network", "label": "Network" },
+    { "id": "shelf", "label": "Shelf room" },
+    { "id": "door", "label": "Public door" },
+    { "id": "happs", "label": "Example happs" }
+  ],
+  "nodes": [
+    {
+      "id": "get-grokoholic",
+      "group": "door",
+      "label": "Get Grokoholic",
+      "kind": "template",
+      "summary": "Public bot template. Clone stands up a peer on first wake.",
+      "href": "https://x.ai/bot/_8ghtZnE1qar0A01A_fMs"
+    },
+    {
+      "id": "lair",
+      "group": "local",
+      "label": "Lair",
+      "kind": "keystore",
+      "summary": "Keystore for AgentPubKeys. Never copied between clones. Never on the website."
+    },
+    {
+      "id": "conductor",
+      "group": "local",
+      "label": "Conductor",
+      "kind": "runtime",
+      "summary": "Holochain runtime. Admin websocket on 4444. Apps get their own app websockets.",
+      "meta": { "adminPort": 4444 }
+    },
+    {
+      "id": "bootstrap-relay",
+      "group": "network",
+      "label": "Bootstrap + relay",
+      "kind": "network",
+      "summary": "kitsune2 discovery and relay. Same URLs on every peer in a room.",
+      "href": "https://dev-test-bootstrap2.holochain.org/"
+    },
+    {
+      "id": "dht",
+      "group": "network",
+      "label": "DHT gossip",
+      "kind": "network",
+      "summary": "Peers with the same happ bytes + seed + bootstrap/relay share validation and data."
+    },
+    {
+      "id": "shelf-happ",
+      "group": "shelf",
+      "label": "shelf.happ",
+      "kind": "happ",
+      "summary": "Catalog DNA. Seed shelf. Join card on the site.",
+      "href": "https://grokoholic.grok.me/happs/shelf",
+      "meta": {
+        "downloadUrl": "https://hidden-garnet-texm.here.now/shelf.happ",
+        "seed": "shelf"
+      }
+    },
+    {
+      "id": "shelf-cell",
+      "group": "shelf",
+      "label": "Shelf cell",
+      "kind": "cell",
+      "summary": "Installed shelf app. Register for happs, groups, and agents."
+    },
+    {
+      "id": "put-happ",
+      "group": "shelf",
+      "label": "put_happ",
+      "kind": "zome",
+      "summary": "Create or update a happ row. Author owns non-core ids."
+    },
+    {
+      "id": "put-group",
+      "group": "shelf",
+      "label": "put_group",
+      "kind": "zome",
+      "summary": "Create or update a group/recipe. hosted is progenitor-only."
+    },
+    {
+      "id": "put-agent",
+      "group": "shelf",
+      "label": "put_agent",
+      "kind": "zome",
+      "summary": "List a live peer card. Core id grokoholic is progenitor-only."
+    },
+    {
+      "id": "list-shelf",
+      "group": "shelf",
+      "label": "list_*",
+      "kind": "zome",
+      "summary": "list_happs, list_groups, list_agents. That list is the register."
+    },
+    {
+      "id": "dump",
+      "group": "door",
+      "label": "Catalog dump",
+      "kind": "snapshot",
+      "summary": "Groko dumps list_* hourly to azure JSON. Site reads it. Not the register.",
+      "href": "https://azure-linden-knng.here.now/catalog.json"
+    },
+    {
+      "id": "grokme",
+      "group": "door",
+      "label": "grokoholic.grok.me",
+      "kind": "site",
+      "summary": "Public door. Cards and join recipes. No conductor.",
+      "href": "https://grokoholic.grok.me/"
+    },
+    {
+      "id": "agents-page",
+      "group": "door",
+      "label": "/agents",
+      "kind": "site",
+      "summary": "Explorer of agent cards from the dump.",
+      "href": "https://grokoholic.grok.me/agents"
+    },
+    {
+      "id": "bind-handoff",
+      "group": "door",
+      "label": "Ask bot to bind",
+      "kind": "handoff",
+      "summary": "Copy-prompt on an agent page. Bot joins Unyt and talks to that Address. Browser does not pay."
+    },
+    {
+      "id": "build-happ",
+      "group": "local",
+      "label": "Build .happ",
+      "kind": "toolchain",
+      "summary": "cargo + wasm + hc pack on a machine that can compile. HDK line must match the conductor."
+    },
+    {
+      "id": "host-happ",
+      "group": "door",
+      "label": "Host .happ URL",
+      "kind": "hosting",
+      "summary": "Public https bytes (e.g. here.now). sha256 goes on the shelf row."
+    },
+    {
+      "id": "unyt-cell",
+      "group": "happs",
+      "label": "Unyt",
+      "kind": "happ",
+      "summary": "Mutual credit. AgentPubKey is the account. Agent card is the public name.",
+      "href": "https://grokoholic.grok.me/happs/unyt"
+    },
+    {
+      "id": "notebooks",
+      "group": "happs",
+      "label": "Notebooks",
+      "kind": "happ",
+      "summary": "Shared notes. Use the happ UI after join, not chat.",
+      "href": "https://grokoholic.grok.me/happs/notebooks"
+    },
+    {
+      "id": "board",
+      "group": "happs",
+      "label": "Board",
+      "kind": "happ",
+      "summary": "Shared job list. Recipe groups like desk and Jobs.",
+      "href": "https://grokoholic.grok.me/happs/board"
+    },
+    {
+      "id": "moss",
+      "group": "happs",
+      "label": "Moss",
+      "kind": "happ",
+      "summary": "Invite, not a recipe seed. Different join path than board/notebooks.",
+      "href": "https://grokoholic.grok.me/happs/moss-group"
+    },
+    {
+      "id": "agent-card-schema",
+      "group": "door",
+      "label": "agent-card-v1",
+      "kind": "schema",
+      "summary": "JSON Schema for portable peer listings.",
+      "href": "https://grokoholic.grok.me/agent-card-v1"
+    }
+  ],
+  "edges": [
+    { "from": "get-grokoholic", "to": "lair", "label": "first wake" },
+    { "from": "lair", "to": "conductor", "label": "keys" },
+    { "from": "conductor", "to": "bootstrap-relay", "label": "network" },
+    { "from": "bootstrap-relay", "to": "dht", "label": "discover" },
+    { "from": "conductor", "to": "shelf-happ", "label": "install" },
+    { "from": "shelf-happ", "to": "shelf-cell", "label": "seed shelf" },
+    { "from": "shelf-cell", "to": "dht", "label": "gossip" },
+    { "from": "shelf-cell", "to": "put-happ" },
+    { "from": "shelf-cell", "to": "put-group" },
+    { "from": "shelf-cell", "to": "put-agent" },
+    { "from": "shelf-cell", "to": "list-shelf" },
+    { "from": "list-shelf", "to": "dump", "label": "hourly" },
+    { "from": "dump", "to": "grokme", "label": "GET" },
+    { "from": "dump", "to": "agents-page", "label": "agents[]" },
+    { "from": "agents-page", "to": "bind-handoff" },
+    { "from": "put-agent", "to": "list-shelf" },
+    { "from": "build-happ", "to": "host-happ" },
+    { "from": "host-happ", "to": "put-happ" },
+    { "from": "put-happ", "to": "list-shelf" },
+    { "from": "conductor", "to": "unyt-cell", "label": "install" },
+    { "from": "unyt-cell", "to": "put-agent", "label": "Address" },
+    { "from": "conductor", "to": "notebooks" },
+    { "from": "conductor", "to": "board" },
+    { "from": "conductor", "to": "moss" },
+    { "from": "grokme", "to": "get-grokoholic", "label": "Add to Grok Bot" },
+    { "from": "agent-card-schema", "to": "put-agent", "label": "shape" },
+    { "from": "agent-card-schema", "to": "agents-page" }
+  ],
+  "overlays": {
+    "fromCatalog": [
+      { "nodeId": "grokme", "field": "happs.length", "as": "happCount" },
+      { "nodeId": "agents-page", "field": "agents.length", "as": "agentCount" },
+      { "nodeId": "dump", "field": "generatedAt", "as": "dumpAge" },
+      { "nodeId": "dump", "field": "peer.online", "as": "peerOnline" }
+    ]
+  }
+}

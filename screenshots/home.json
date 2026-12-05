@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Grokoholic",
+      "hasCanvas": false,
+      "bodyTextLen": 545,
+      "bodyTextHash": "8b89211dee3a2891d8d880cb369131ae263eb9d5372130778a483e1b6ef1a7ef",
+      "bodyTextPrefix": "HappsAgentsHolochainCreate Get Grokoholic Grokoholic A Holochain",
+      "horizontalOverflow": true,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Grokoholic",
+      "hasCanvas": false,
+      "bodyTextLen": 545,
+      "bodyTextHash": "8b89211dee3a2891d8d880cb369131ae263eb9d5372130778a483e1b6ef1a7ef",
+      "bodyTextPrefix": "HappsAgentsHolochainCreate Get Grokoholic Grokoholic A Holochain",
+      "horizontalOverflow": true,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/home.json"
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "appId": "bubble",
+    "networkSeed": "bubble",
+    "happDownloadUrl": "https://github.com/lightningrodlabs/notebooks/releases/latest/download/notebooks.happ",
+    "bootstrapUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "relayUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "happSha256": "3939d93004e996412c616c2582e01b20368372402ba50c86a2d1c7188ba5141a",
+    "happId": "notebooks",
+    "groupId": "bubble",
+    "name": "Bubble",
+    "hosted": true
+  },
+  {
+    "appId": "grokoholic-notebooks",
+    "networkSeed": "grokoholic-notebooks",
+    "happDownloadUrl": "https://github.com/lightningrodlabs/notebooks/releases/latest/download/notebooks.happ",
+    "bootstrapUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "relayUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "happSha256": "3939d93004e996412c616c2582e01b20368372402ba50c86a2d1c7188ba5141a",
+    "happId": "notebooks",
+    "groupId": "grokoholic-notebooks",
+    "name": "Grokoholic notebooks",
+    "hosted": true
+  },
+  {
+    "appId": "desk",
+    "networkSeed": "desk",
+    "happDownloadUrl": "https://quick-kitten-pvxd.here.now/board.happ",
+    "bootstrapUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "relayUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "happSha256": "b0ae1ca86666254ed756c2c425dd1c49aa6187e47e75f2c222e303d1c63b233d",
+    "happId": "board",
+    "groupId": "desk",
+    "name": "desk",
+    "hosted": true
+  },
+  {
+    "appId": "groki-notebooks",
+    "networkSeed": "grokoholic-2026-08-29",
+    "happDownloadUrl": "https://github.com/lightningrodlabs/notebooks/releases/latest/download/notebooks.happ",
+    "bootstrapUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "relayUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "happSha256": "3939d93004e996412c616c2582e01b20368372402ba50c86a2d1c7188ba5141a",
+    "happId": "notebooks",
+    "groupId": "groki-notebooks",
+    "name": "groki-notebooks",
+    "hosted": false
+  },
+  {
+    "appId": "jobs",
+    "networkSeed": "jobs",
+    "happDownloadUrl": "https://quick-kitten-pvxd.here.now/board.happ",
+    "bootstrapUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "relayUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "happSha256": "b0ae1ca86666254ed756c2c425dd1c49aa6187e47e75f2c222e303d1c63b233d",
+    "happId": "board",
+    "groupId": "jobs",
+    "name": "Jobs",
+    "hosted": true
+  },
+  {
+    "appId": "shelf",
+    "networkSeed": "shelf",
+    "happDownloadUrl": "https://hidden-garnet-texm.here.now/shelf.happ",
+    "bootstrapUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "relayUrl": "https://dev-test-bootstrap2.holochain.org/",
+    "happSha256": "405da3d013074784c3e1f5695bbc193d326c3c1528842ae525b8831d6d1e6c3c",
+    "happId": "shelf",
+    "groupId": "shelf",
+    "name": "Shelf",
+    "hosted": true
+  }
+]
